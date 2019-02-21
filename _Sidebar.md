@@ -3,5 +3,5 @@
 * Luven's API
     * Good to know
     * [General functions](https://github.com/lionelleeser/Luven/wiki/General-functions)
-    * Camera
+    * [Integrated camera](https://github.com/lionelleeser/Luven/wiki/Integrated-camera)
     * Lights
