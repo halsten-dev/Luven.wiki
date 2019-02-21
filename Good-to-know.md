@@ -21,3 +21,10 @@ Use this repo Issues : https://github.com/chicogamedev/Luven/issues
 For new features you can implement yourself what you need since Luven is open source. But I'll be happy to know about what your need was or are ! And I will surely löve discuss it with you ! 😃 
 
 For simple feedback just contact me on twitter : https://twitter.com/ChicoGameDev
+
+# What does Luven mean ?
+From the latin word : Lumen
+
+>Lumen + Love = **Luven**
+
+Luven is already the name of a small village in Switzerland... I'm Swiss, Luven is Swiss, so that's great !
