@@ -4,4 +4,4 @@
     * Good to know
     * [General functions](https://github.com/lionelleeser/Luven/wiki/General-functions)
     * [Integrated camera](https://github.com/lionelleeser/Luven/wiki/Integrated-camera)
-    * Lights
+    * [Lights](https://github.com/lionelleeser/Luven/wiki/Lights)
