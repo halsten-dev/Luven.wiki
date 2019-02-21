@@ -16,7 +16,7 @@ You will probably need that for a 2.5D game, try to init Luven this way :
 If it don't fit your needs just experiment with these parameters.
 
 # I need something or I want to report a bug, how ?
-Use this repo Issues : https://github.com/lionelleeser/Luven/issues
+Use this repo Issues : https://github.com/chicogamedev/Luven/issues
 
 For new features you can implement yourself what you need since Luven is open source. But I'll be happy to know about what your need was or are ! And I will surely löve discuss it with you ! 😃 
 
