@@ -3,8 +3,6 @@ Luven is a minimalist lighting system that comes with an integrated camera syste
 
 In other words Luven is a great lib to start your game from the beginning, but can also easily be integrated into your current Löve2D project. And this wiki is here to help you using Luven.
 
-![Luven in Battle Mage Dungeon Rush](https://twitter.com/i/status/1098077793366228993)
-
 # How can I follow project evolution ?
 
 - You can follow me on twitter : https://twitter.com/ChicoGameDev
