@@ -13,8 +13,8 @@ Next in your `love.load()` function :
 
 Then you need to initialize the Luven camera's position and scale based on your needs : 
 
-    Luven.camera.init(love.graphics.getWidth() / 2, love.graphics.getHeight / 2) -- center the camera.
-    Luven.camera.setScale(2) -- set a x2 zoom on the camera.
+    Luven.camera:init(love.graphics.getWidth() / 2, love.graphics.getHeight / 2) -- center the camera.
+    Luven.camera:setScale(2) -- set a x2 zoom on the camera.
 
 In the `love.update(dt)` function there is something to call too : 
 
