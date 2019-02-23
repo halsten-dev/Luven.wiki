@@ -1,4 +1,3 @@
-# Luven's basics
 To get started quick and easy with Luven this page is what you want to read. The first thing is to import Luven to your project.
 
 Put **luven.lua** in your project folder (for exemple your _lib/_ folder) : 
@@ -35,3 +34,5 @@ And in `love.draw()` function :
     end
 
 In order to be a nice person for the memory of your players you can use `Luven.dispose()` when you don't need it anymore. 
+
+One more thing, if you are using the integrated camera you should check what's available here : [Integrated camera](https://github.com/chicogamedev/Luven/wiki/Integrated-camera)
