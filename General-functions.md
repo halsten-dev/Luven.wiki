@@ -28,6 +28,24 @@
 
 ***
 
+**luven.registerLightShape( name, spritePath, [ originX ], [ originY ] )** : 
+
+- Description
+    - Whatever light shape you dream about you can register it to Luven with this single function. Give it a name and access it later like that `Luven.lightShapes.exampleName` as a light shape parameter (see [Lights](https://github.com/chicogamedev/Luven/wiki/Lights) page)
+- Params
+    - name : TEXT
+        - Have to be unique, else an error will be raised.
+    - spritePath : TEXT 
+        - Path to light sprite.
+    - originX : NUMBER
+        - Set the origin on the x axis for the light shape
+        - half the width of the sprite by default
+    - originY : NUMBER
+        - Set the origin on the y axis for the light shape
+        - half the height of the sprite by default
+
+***
+
 **luven.update( dt )** : 
 
 - Description
