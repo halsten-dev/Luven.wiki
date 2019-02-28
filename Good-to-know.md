@@ -6,16 +6,7 @@ But your camera will need to be able to give it's view matrix. The integrated ca
 But at the end it's just math, so once you have your view matrix you can send it with `luven.sendCustomViewMatrix()` (see [General functions](https://github.com/lionelleeser/Luven/wiki/General-functions))
 
 # How many lights can I use simultaneously with Luven ?
-By default 32, but if you want to increase or decrease this number you need to go in the **luven.lua** file change the var _NUM_LIGHT_ and the one in the shader code too.
-
-For the moment Luven require a good configuration to run well. But the lib will get better over time and the light limitation will rise exponentially. 
-
-# How can I get oval lights ?
-You will probably need that for a 2.5D game, try to init Luven this way : 
-
-    Luven.init(love.graphics.getWidth(), love.graphics.getHeight())
-
-If it don't fit your needs just experiment with these parameters.
+By default 500, but if you want to increase or decrease this number you need to go in the **luven.lua** file change the var _NUM_LIGHT_ ! But really ... will you need more ?
 
 # I need something, I want to report a bug or give my feedback, how ?
 Use this repo Issues : https://github.com/chicogamedev/Luven/issues
