@@ -1,7 +1,7 @@
 
 ***
 
-**luven.addNormalLight( x, y, color, power )** :
+**luven.addNormalLight( x, y, color, power, [ lightShape ], [ angle ], [ sx ], [ sy ] )** :
 
 - Description
     - Add a normal light to the engine.
@@ -10,13 +10,20 @@
     - y : NUMBER
     - color : COLOR : { r, g, b }
     - power : NUMBER : Positive
+    - lightShape : LIGHTSHAPE
+         - By default luven.lightShapes.round
+    - angle : NUMBER
+        - 0 by default (value in radians)
+    - sx : NUMBER
+    - sy : NUMBER
+        - scale x and y for the light (watch out to adapt the power !)
 - Return
     - lightId : NUMBER
         - Important ID to keep in a variable to be able to use others light functions.
 
 ***
 
-**luven.addFlickeringLight( x, y, colorRange, powerRange, speedRange )** :
+**luven.addFlickeringLight( x, y, colorRange, powerRange, speedRange, [ lightShape ], [ angle ], [ sx ], [ sy ] )** :
 
 - Description
     - Add a flickering light to the engine.
@@ -29,13 +36,20 @@
         - A power range for the random system.
     - speedRange : NUMBER RANGE : { min = n, max = n }
         - A speed range for the random system.
+    - lightShape : LIGHTSHAPE
+         - By default luven.lightShapes.round
+    - angle : NUMBER
+        - 0 by default (value in radians)
+    - sx : NUMBER
+    - sy : NUMBER
+        - scale x and y for the light (watch out to adapt the power !)
 - Return
     - lightId : NUMBER
         - Important ID to keep in a variable to be able to use others light functions. 
 
 ***
 
-**luven.addFlashingLight( x, y, color, maxPower, speed )** :
+**luven.addFlashingLight( x, y, color, maxPower, speed, [ lightShape ], [ angle ], [ sx ], [ sy ] )** :
 
 - Description
     - Add a flashing light to the engine, these lights are "OneShot" so this function does not return a lightId.
@@ -44,6 +58,13 @@
     - y : NUMBER
     - maxPower : NUMBER : Positive
     - speed : NUMBER : Positive
+    - lightShape : LIGHTSHAPE
+         - By default luven.lightShapes.round
+    - angle : NUMBER
+        - 0 by default (value in radians)
+    - sx : NUMBER
+    - sy : NUMBER
+        - scale x and y for the light (watch out to adapt the power !)
 
 ***
 
@@ -84,6 +105,32 @@
     - lightId : NUMBER
     - x : NUMBER
     - y : NUMBER
+
+***
+
+**luven.setLightRotation( lightId, dr )** : 
+
+- Description
+    - Set the rotation angle
+- Params
+    - lightId : NUMBER
+    - dr : NUMBER
+        - Value in radians
+
+***
+
+**luven.setLightScale( lightId, [ sx ], [ sy ] )** : 
+
+- Description
+    - Set the scale of the light
+- Params
+    - lightId : NUMBER
+    - sx : NUMBER
+        - 1 by default
+    - sy : NUMBER
+        - sx by default
+
+***
 
 **luven.moveLight( lightId, dx, dy )** :
 
@@ -129,5 +176,27 @@
     - lightId : NUMBER
 - Return
     - color : COLOR : { r, g, b }
+
+***
+
+**luven.getLightRotation( lightId )** : 
+
+- Description
+    - Return the current rotation of a light.
+- Params
+    - lightId : NUMBER
+- Return
+    - angle : NUMBER : radians
+
+***
+
+**luven.getLightScale( lightId )** : 
+
+- Description
+    - Return the current scale of a light.
+- Params
+    - lightId : NUMBER
+- Return
+    - sx, sy : NUMBER
 
 ***
