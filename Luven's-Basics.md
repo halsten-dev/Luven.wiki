@@ -1,8 +1,8 @@
 To get started quick and easy with Luven this page is what you want to read. The first thing is to import Luven to your project.
 
-Put **luven.lua** in your project folder (for exemple your _lib/_ folder) : 
+Put the **luven** folder in your project folder (for exemple your _lib/_ folder) : 
 
-`Luven = require "lib/luven"`
+`Luven = require "lib/luven/luven"`
 
 Next in your `love.load()` function : 
     
