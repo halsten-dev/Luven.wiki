@@ -1,5 +1,3 @@
-# Functions
-
 ***
 
 **luven.camera:init( x, y )** :
