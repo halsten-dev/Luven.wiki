@@ -79,6 +79,41 @@
 
 ***
 
+**luven.camera:setFade( duration, color, [action] )** : 
+
+- Description
+    - Define a fading action
+- Params
+    - duration : NUMBER : Positive
+        - Duration in seconds of the fading.
+    - color : COLOR : { r, g, b, a }
+        - The default color is { 0, 0, 0, 0 }, the alpha channel is very important.
+    - action : FUNCTION
+        - This action is executed when the fading is over.
+
+***
+
+**luven.camera:setMoveTarget( x, y )** : 
+
+- Description
+    - Define the target that the camera have to move to.
+- Params
+    - x : NUMBER
+    - y : NUMBER
+
+***
+
+**luven.camera:setMoveSmooth( x, [y] )** : 
+
+- Description
+    - Define the smoothness of the camera follow movement
+- Params
+    - x : NUMBER
+    - y : NUMBER
+         - Optional takes same value as x if omitted.
+
+***
+
 # Public fields
 
 All these are accessible... but I encourage you to only read them.
