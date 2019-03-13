@@ -24,6 +24,13 @@
 
 ***
 
+**luven.camera:draw()** : 
+
+- Description
+    - Call it on top of everything (used to draw the fade feature)
+
+***
+
 **luven.camera:setPosition( x, y )** :
 
 - Description
