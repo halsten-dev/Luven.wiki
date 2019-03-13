@@ -1,7 +1,5 @@
 # Functions
 
-***
-
 **luven.camera:init( x, y )** :
 
 - Description
@@ -82,8 +80,6 @@
 ***
 
 # Public fields
-
-***
 
 All these are accessible... but I encourage you to only read them.
 
