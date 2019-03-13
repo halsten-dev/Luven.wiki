@@ -1,3 +1,5 @@
+# Functions
+
 ***
 
 **luven.camera:init( x, y )** :
@@ -76,5 +78,35 @@
         - Duration in seconds of the camera shake.
     - magnitude : NUMBER : Positive
         - Force of the camera shake.
+
+***
+
+# Public fields
+
+***
+
+All these are accessible... but I encourage you to only read them.
+
+- luven.camera.x
+- luven.camera.y
+- luven.camera.scaleX
+- luven.camera.scaleY
+- luven.camera.rotation
+- luven.camera.transform
+
+- luven.camera.shakeDuration
+- luven.camera.shakeMagnitude
+
+- luven.camera.fading
+- luven.camera.fadeDuration
+- luven.camera.fadeTimer
+- luven.camera.fadeColor
+- luven.camera.startFadeColor
+- luven.camera.endFadeColor
+- luven.camera.fadeAction
+
+- luven.camera.useTarget
+- luven.camera.moveTarget
+- luven.camera.moveSmooth
 
 ***
