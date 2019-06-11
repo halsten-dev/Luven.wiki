@@ -1,9 +1,7 @@
 # Can I use my own camera ?
 Yes you can just pass _false_ to the third parameter of `luven.init()`. 
 
-But your camera will need to be able to give it's view matrix. The integrated camera in Luven uses the [Transform](https://love2d.org/wiki/Transform) and can simply get the current matrix of the camera. 
-
-But at the end it's just math, so once you have your view matrix you can send it with `luven.sendCustomViewMatrix()` (see [General functions](https://github.com/lionelleeser/Luven/wiki/General-functions))
+Manage your camera in your love.update() function as usual.
 
 # How many lights can I use simultaneously with Luven ?
 By default 500, but if you want to increase or decrease this number you need to go in the **luven.lua** file change the var _NUM_LIGHT_ ! But really ... will you need more ?
