@@ -86,8 +86,6 @@
 
 ***
 
-***
-
 **luven.newColor(r, g, b, [a])** :
 
 - Description
