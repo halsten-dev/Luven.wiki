@@ -85,3 +85,57 @@
     - lightCount : NUMBER
 
 ***
+
+***
+
+**luven.newColor(r, g, b)** :
+
+- Description
+    - Return a color table that can be given to Luven as a COLOR parameter.
+- Params
+    - r : NUMBER
+        - Red channel
+    - g : NUMBER
+        - Green channel
+    - b : NUMBER
+        - Blue channel
+- Return
+    - color : { r, g, b }
+
+***
+
+**luven.newColorRange(minR, minG, minB, maxR, maxG, maxB)** :
+
+- Description
+    - Return a color range table that can be given to Luven as a COLOR RANGE parameter.
+- Params
+    - minR : NUMBER
+        - Minimal value of the red channel
+    - minG : NUMBER
+        - Minimal value of the green channel
+    - minB : NUMBER
+        - Minimal value of the blue channel
+    - maxR : NUMBER
+        - Maximal value of the red channel
+    - maxG : NUMBER
+        - Maximal value of the green channel
+    - maxB : NUMBER
+        - Maximal value of the blue channel
+- Return
+    - color range : { min = { minR, minG, minB }, max = { maxR, maxG, maxB } }
+
+***
+
+**luven.newNumberRange(minN, maxN)** :
+
+- Description
+    - Return a number range table that can be given to Luven as a NUMBER RANGE parameter.
+- Params
+    - minN : NUMBER
+        - Minimal value
+    - maxN : NUMBER
+        - Minimal value
+- Return
+    - number range : { min = minN, max = maxN }
+
+***
