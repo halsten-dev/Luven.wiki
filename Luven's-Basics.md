@@ -15,6 +15,10 @@ Then you need to initialize the Luven camera's position and scale based on your 
     Luven.camera:init(love.graphics.getWidth() / 2, love.graphics.getHeight() / 2) -- center the camera.
     Luven.camera:setScale(2) -- set a x2 zoom on the camera.
 
+In order to create a light it's simple : 
+
+    lightID = Luven.addNormalLight(x, y, Luven.newColor(1.0, 0.75, 0.5), 0.9)
+
 In the `love.update(dt)` function there is something to call too : 
 
     function love.update(dt)
