@@ -88,7 +88,7 @@
 
 ***
 
-**luven.newColor(r, g, b)** :
+**luven.newColor(r, g, b, [a])** :
 
 - Description
     - Return a color table that can be given to Luven as a COLOR parameter.
@@ -99,30 +99,36 @@
         - Green channel
     - b : NUMBER
         - Blue channel
+    - a : NUMBER
+        - Alpha channel (1 by default)
 - Return
-    - color : { r, g, b }
+    - color : { r, g, b, a }
 
 ***
 
-**luven.newColorRange(minR, minG, minB, maxR, maxG, maxB)** :
+**luven.newColorRange([minR], [minG], [minB], [maxR], [maxG], [maxB], [minA], [maxA])** :
 
 - Description
     - Return a color range table that can be given to Luven as a COLOR RANGE parameter.
 - Params
     - minR : NUMBER
-        - Minimal value of the red channel
+        - Minimal value of the red channel (0 by default)
     - minG : NUMBER
-        - Minimal value of the green channel
+        - Minimal value of the green channel (0 by default)
     - minB : NUMBER
-        - Minimal value of the blue channel
+        - Minimal value of the blue channel (0 by default)
     - maxR : NUMBER
-        - Maximal value of the red channel
+        - Maximal value of the red channel (0 by default)
     - maxG : NUMBER
-        - Maximal value of the green channel
+        - Maximal value of the green channel (0 by default)
     - maxB : NUMBER
-        - Maximal value of the blue channel
+        - Maximal value of the blue channel (0 by default)
+    - minA : NUMBER
+        - Minimal value of the alpha channel (1 by default)
+    - maxA : NUMBER
+        - Maximal value of the alpha channel (1 by default)
 - Return
-    - color range : { min = { minR, minG, minB }, max = { maxR, maxG, maxB } }
+    - color range : { min = { minR, minG, minB, minA }, max = { maxR, maxG, maxB, maxA } }
 
 ***
 
