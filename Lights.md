@@ -87,6 +87,16 @@
 
 ***
 
+**luven.setLightPowerRange( lightId, powerRange )** :
+
+- Description
+    - Change the power range of a light.
+- Params
+    - lightId : NUMBER
+    - power range : NUMBER RANGE
+
+***
+
 **luven.setLightColor( lightId, color )** :
 
 - Description
@@ -94,6 +104,16 @@
 - Params
     - lightId : NUMBER
     - color : COLOR : { r, g, b }
+
+***
+
+**luven.setLightColorRange( lightId, colorRange )** :
+
+- Description
+    - Change the color range of a light.
+- Params
+    - lightId : NUMBER
+    - colorRange : COLOR RANGE
 
 ***
 
@@ -116,6 +136,16 @@
     - lightId : NUMBER
     - dr : NUMBER
         - Value in radians
+
+***
+
+**luven.setLightSpeedRange( lightId, speedRange )** :
+
+- Description
+    - Change the speed range of a light.
+- Params
+    - lightId : NUMBER
+    - speedRange : NUMBER RANGE
 
 ***
 
@@ -168,6 +198,17 @@
 
 ***
 
+**luven.getLightPowerRange( lightId )** :
+
+- Description
+    - Return the current power range of a light.
+- Params
+    - lightId : NUMBER
+- Return
+    - power range : NUMBER RANGE
+
+***
+
 **luven.getLightColor( lightId )** :
 
 - Description
@@ -179,6 +220,18 @@
 
 ***
 
+
+**luven.getLightColorRange( lightId )** :
+
+- Description
+    - Return the current color range of a light.
+- Params
+    - lightId : NUMBER
+- Return
+    - color range : COLOR RANGE
+
+***
+
 **luven.getLightRotation( lightId )** : 
 
 - Description
@@ -187,6 +240,17 @@
     - lightId : NUMBER
 - Return
     - angle : NUMBER : radians
+
+***
+
+**luven.getLightSpeedRange( lightId )** :
+
+- Description
+    - Return the current speed range of a light.
+- Params
+    - lightId : NUMBER
+- Return
+    - speed range : NUMBER RANGE
 
 ***
 
