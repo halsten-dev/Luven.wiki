@@ -9,7 +9,7 @@
     - x : NUMBER
     - y : NUMBER
     - color : COLOR : { r, g, b }
-    - power : NUMBER : Positive
+    - power : NUMBER : Positive (light size multiplier, value between 0 and 1 recommended)
     - lightShape : LIGHTSHAPE
          - By default luven.lightShapes.round
     - angle : NUMBER
@@ -33,9 +33,9 @@
     - colorRange : COLOR RANGE : { min = { r, g, b }, max = { r, g, b } }
         - A color range for the random system.
     - powerRange : NUMBER RANGE : { min = n, max = n }
-        - A power range for the random system.
+        - A power range for the random system. (light size multiplier, value between 0 and 1 recommended)
     - speedRange : NUMBER RANGE : { min = n, max = n }
-        - A speed range for the random system.
+        - A speed range for the random system. (in seconds)
     - lightShape : LIGHTSHAPE
          - By default luven.lightShapes.round
     - angle : NUMBER
@@ -56,8 +56,8 @@
 - Params
     - x : NUMBER
     - y : NUMBER
-    - maxPower : NUMBER : Positive
-    - speed : NUMBER : Positive
+    - maxPower : NUMBER : Positive (light size multiplier, value between 0 and 1 recommended)
+    - speed : NUMBER : Positive (in seconds)
     - lightShape : LIGHTSHAPE
          - By default luven.lightShapes.round
     - angle : NUMBER
@@ -80,7 +80,7 @@
 **luven.setLightPower( lightId, power )** :
 
 - Description
-    - Change the power of a light.
+    - Change the power of a light. (light size multiplier, value between 0 and 1 recommended)
 - Params
     - lightId : NUMBER
     - power : NUMBER
