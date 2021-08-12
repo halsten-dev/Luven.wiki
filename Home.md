@@ -8,5 +8,4 @@ In other words Luven is a great lib to start your game from the beginning, but c
 # How can I follow project evolution ?
 
 - You can follow me on twitter : https://twitter.com/ChicoGameDev
-- Or follow the project's trello : https://trello.com/b/4kLFwfyV
 - Or just star this repo on GitHub.
