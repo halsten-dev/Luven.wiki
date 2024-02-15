@@ -183,7 +183,7 @@
     - lightId : NUMBER
 - Return
     - x, y : NUMBER
-        - Exemple : `local x, y = Luven.getLightPostition(lightId)`
+        - Example : `local x, y = Luven.getLightPosition(lightId)`
 
 ***
 
